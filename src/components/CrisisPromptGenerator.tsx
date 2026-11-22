@@ -5,38 +5,38 @@ import SituationSelector from './SituationSelector';
 
 const CONTEXT_ITEMS = [
   {
-    label: 'Fioul : la fraction suivante maintenant, pas toute la cuve',
-    text: 'Le fioul domestique coûte environ 1 900 € les 1 000 litres fin octobre. En Allemagne, il a presque doublé en un an. Le Rhin, tombé le 1er octobre à −6 cm à Kaub (record historique), est de nouveau navigable depuis le 26 octobre : la surprime logistique recule, celle de la guerre reste. D\u2019où : commander la fraction suivante dans les semaines qui viennent, sans remplir toute la cuve d\u2019un coup. Qui n\u2019a rien en cuve commande maintenant au moins jusqu\u2019au printemps.',
-    action: '→ Commander la fraction suivante dans les prochaines semaines',
+    label: 'Fioul : une fenêtre plus favorable, mais pas toute la cuve',
+    text: 'Le fioul domestique coûte environ 1 750 € les 1 000 litres (22 novembre), contre 1 890 à 1 950 € fin octobre : qui a besoin d\u2019une partie de sa cuve a un moment plus favorable que ces trois derniers mois. Mais le prix reste élevé, et si les États-Unis arrêtent des pétroliers iraniens, l\u2019Iran promet des frappes sur les installations énergétiques du Golfe : le fioul suivrait en quelques jours. Le Rhin est de nouveau pleinement navigable (224 cm à Kaub le 22 novembre, après 5 cm début novembre) : la surprime logistique a disparu, celle de la guerre reste. D\u2019où : une partie de la cuve maintenant, pas tout le besoin annuel d\u2019un coup.',
+    action: '→ Une partie de la cuve maintenant, pas toute',
   },
   {
-    label: 'Les gouvernements conseillent désormais eux-mêmes de faire des réserves',
-    text: 'Le Royaume-Uni a lancé le 22 octobre la campagne « Be Ready » : tenir 72 heures sans électricité, eau ni réseau — eau, nourriture sans cuisson, radio, lampe, médicaments, batterie externe, liquide. La Normandie a appelé le 27 octobre à préparer un kit pour trois jours. Newsweek recense 33 États, dont 17 en Europe. Pendant des années, c\u2019était une lubie ; aujourd\u2019hui, c\u2019est une recommandation officielle, sans menace précise. Ces conseils sont raisonnables, et ils arrivent tard. Qui a déjà des réserves n\u2019a rien à rattraper ; qui n\u2019a rien commence par 72 heures. Pas besoin d\u2019achats de panique.',
-    action: '→ Cette semaine : 72 heures. Ensuite, élargir tranquillement',
+    label: 'Les gouvernements conseillent des réserves : ce qui s\u2019en est suivi',
+    text: 'Le Royaume-Uni a lancé le 22 octobre « Be Ready » : tenir 72 heures sans électricité, eau ni réseau. Dix jours plus tard, Worldpanel mesurait +67 % pour l\u2019eau, +37 % pour les conserves, +284 % pour les lampes de poche ; le gouvernement cite la météo, les inondations et les cyberattaques, pas l\u2019Iran. Le Japon recommande depuis le 2 novembre trois jours à une semaine de réserves ; en France, un cycle national d\u2019exercices de résilience a commencé le 18 novembre ; en Allemagne, le BBK conseille toujours dix jours, trois comme point de départ. Ces conseils sont raisonnables et sans alarmisme. Le Royaume-Uni montre ce qui arrive quand tout le monde achète en même temps : de brèves ruptures sur certains articles. Qui a déjà des réserves n\u2019a rien à rattraper ; qui n\u2019a rien commence par 72 heures, calmement.',
+    action: '→ 72 heures pour commencer, puis élargir tranquillement',
   },
   {
-    label: 'Gazole : premières pompes vides, en France d\u2019abord',
-    text: 'Le gazole coûte 2,352 €/L (semaine du 26 octobre), plus cher que l\u2019essence. Le 27 octobre, 9,3 % des stations françaises manquaient de gazole — le double en cinq jours — et 20 % des stations du Grand Est étaient à sec le 28 octobre. Bruxelles ne voit « pas de pénurie physique » ; onze pays de l\u2019UE, dont la France, libèrent 20,5 millions de barils de gazole de leurs réserves stratégiques jusqu\u2019à fin janvier. Le manque frappe d\u2019abord la distribution, station par station. Et le pétrole est partout : plastiques, produits d\u2019entretien, textiles, emballages.',
+    label: 'Gazole : moins de pompes vides, un prix en baisse',
+    text: 'Le gazole coûte 2,123 €/L (semaine du 16 novembre), contre 2,352 € fin octobre. Le 16 novembre, 5,4 % des stations françaises manquaient de gazole, contre 9,3 % fin octobre. La France libère de novembre à janvier 10 millions de barils de gazole au prix coûtant ; onze États de l\u2019UE en libèrent 20,5 millions jusqu\u2019au 31 janvier. Bruxelles ne voit « pas de pénurie physique », mais son groupe de suivi attend un marché du gazole tendu jusqu\u2019en 2027. Le manque frappe d\u2019abord la distribution, station par station. Un bond du pétrole après une escalade se verrait vite à la pompe.',
     action: '→ Ne pas rouler sous le demi-réservoir',
   },
   {
-    label: 'L\u2019hiver commence avec des stocks de gaz au plus bas',
-    text: 'Les stocks de gaz de l\u2019UE sont à 74,6 % (21 octobre), contre 89,4 % en moyenne quinquennale — le plus bas pour cette date depuis 2011 ; l\u2019Allemagne est autour de 61 %. Le TTF dépasse 100 €/MWh depuis le 28 octobre, +36 % en un mois. Les analystes le disent ouvertement : l\u2019Europe a besoin d\u2019un hiver doux. Une rupture n\u2019est pas le scénario probable, un hiver cher est certain. La facture arrive avec la régularisation du printemps 2027.',
-    action: '→ Augmenter volontairement ses mensualités de 20 à 30 %',
+    label: 'Le gaz est moins cher, les stocks ne sont pas remontés',
+    text: 'Le TTF est à 86-90 €/MWh, contre ~103 fin octobre, mais avant la guerre il valait 30 à 33 €. Les stocks de gaz de l\u2019UE sont à 70,15 % (17 novembre) contre 81,89 % un an plus tôt, le plus bas pour cette date depuis 2013 ; l\u2019Allemagne est à 57,1 %, un record bas, et le stockage se vide. Du gel est annoncé pour fin novembre ; les modèles à long terme divergent. Scénario de l\u2019AIE : stocks de l\u2019UE sous 10 % fin mars 2027 en cas d\u2019hiver froid et de GNL rare, un scénario et non une prévision. Si l\u2019hiver suffit, c\u2019est la météo qui le décidera.',
+    action: '→ Ne pas baisser ses mensualités d\u2019énergie',
   },
   {
     label: 'Hormuz : ce que disent les gouvernements et ce que mesurent les données',
-    text: 'L\u2019armée américaine déclare les routes principales déminées. L\u2019agence britannique UKMTO compte environ 70 % de passages en moins qu\u2019avant la guerre dans la semaine au 28 octobre, et octobre a été le pire mois du conflit avec au moins 35 attaques contre des navires. Le brut passe en partie sous escorte ; gazole, GNL, engrais et conteneurs presque pas. Le Brent est autour de 113 à 118 $, contre ~72 $ avant la guerre. Les négociations butent sur l\u2019ordre des concessions ; après les élections américaines du 3 novembre, de nouvelles frappes sont possibles. Les conteneurs contournent par le cap : 10 à 14 jours de plus.',
-    action: '→ Ce dont on aura besoin cet hiver se commande maintenant',
+    text: 'Un élu américain affirmait le 8 novembre qu\u2019il passe plus de pétrole par Hormuz qu\u2019avant la guerre ; PolitiFact : « Mostly False ». Kpler mesure environ la moitié (8,26 millions de barils/jour, 48 % de la base d\u2019avant-guerre). L\u2019agence britannique UKMTO compte 263 passages dans la semaine au 18 novembre, environ 65 % de moins qu\u2019avant la guerre ; il y a eu 31 attaques en octobre et environ 19 en novembre jusqu\u2019au 18, plus trois autres les 20 et 21. Le Brent a pourtant perdu plus de 20 %, à 92,57 $ (contre ~72 $ avant la guerre) : le marché parie sur la diplomatie et sur un excédent de pétrole, pas sur ce que mesurent les navires. Les États-Unis et l\u2019Iran échangent des frappes depuis le 3 novembre ; Trump annonce sa prochaine décision « après le début de l\u2019année ».',
+    action: '→ Le prix n\u2019est pas un bulletin de situation',
   },
   {
     label: 'Réserve de liquidités',
-    text: 'En cas de coupure de courant, carte et distributeurs tombent localement ; en cas de stress bancaire, des plafonds de retrait peuvent être imposés du jour au lendemain (Grèce 2015). Le Royaume-Uni cite désormais l\u2019argent liquide dans sa liste officielle. Avoir une semaine de dépenses courantes en liquide chez soi n\u2019est pas de l\u2019alarmisme.',
+    text: 'En cas de coupure de courant, carte et distributeurs tombent localement ; en cas de stress bancaire, des plafonds de retrait peuvent être imposés du jour au lendemain. Avoir une semaine de dépenses courantes en liquide chez soi n\u2019est pas de l\u2019alarmisme ; le liquide fait partie de l\u2019équipement de base selon le BBK et « Be Ready ».',
     action: '→ Retirer progressivement, pas d\u2019un coup',
   },
   {
     label: 'Court, moyen et long terme',
-    text: 'Court terme (d\u2019ici fin novembre) : nouvelles frappes possibles après le 3 novembre, gazole tendu dans la distribution, fraction de fioul tant que le Rhin est navigable, réserve de base de 72 heures. Moyen terme (décembre à mars) : un hiver avec des stocks de gaz au plus bas, régularisation au printemps 2027. Long terme : les trains de GNL qataris endommagés demandent trois à cinq ans, la récolte 2027 portera le coût du phosphate, et l\u2019étiage du Rhin revient (2018, 2022, 2026). Les bonnes nouvelles comptent aussi : l\u2019oléoduc saoudien Est-Ouest fonctionne de nouveau, un effondrement n\u2019est pas le scénario. Le vrai risque reste la paralysie : une seule action concrète cette semaine vaut mieux que tout comprendre sans agir.',
+    text: 'Court terme (d\u2019ici mi-décembre) : prix en baisse mais frappes de nouveau échangées ; une partie de la cuve de fioul, réservoir jamais sous la moitié, réserve de base de 72 heures. Dates : OPEP+ le 29 novembre, FAO le 4 décembre, Conseil énergie de l\u2019UE le 10 décembre. Moyen terme (janvier à mars) : stocks de gaz très bas en fin d\u2019hiver, fin de l\u2019interdiction russe d\u2019exporter du gazole et des déblocages de l\u2019UE le 31 janvier, Trump veut décider « après le début de l\u2019année ». Long terme (2027 et au-delà) : le GNL qatari demande environ trois ans, la récolte 2027 portera des engrais chers, et le Rhin oscille entre extrêmes : le fioul se remplit au printemps. Ce qui s\u2019est amélioré : Rhin navigable, moins de stations sans gazole, prix alimentaires mondiaux en légère baisse. Ni panique, ni fin d\u2019alerte. Le vrai risque reste la paralysie : une seule action concrète cette semaine vaut mieux que tout comprendre sans agir.',
     accent: true,
   },
 ];
@@ -51,7 +51,7 @@ export default function CrisisPromptGenerator() {
       {/* Header */}
       <div className="text-center mb-10">
         <span className="inline-block text-[0.65rem] font-semibold uppercase tracking-[0.14em] text-accent mb-4">
-          Mise à jour : 31 octobre 2026 · Gratuit · sans inscription
+          Mise à jour : 22 novembre 2026 · Gratuit · sans inscription
         </span>
         <h1 className="font-serif text-3xl sm:text-4xl font-bold text-text-primary mb-4 leading-tight">
           Hormuz bloqué — qu'est-ce que ça change pour vous&nbsp;?
@@ -230,7 +230,7 @@ export default function CrisisPromptGenerator() {
         <div className="flex-1 min-w-0">
           <div className="flex items-center gap-2 mb-1">
             <span className="text-base font-semibold text-text-primary">État des lieux interactif</span>
-            <span className="text-xs text-accent font-semibold uppercase tracking-wide border border-accent/25 rounded px-1.5 py-0.5">31.10.</span>
+            <span className="text-xs text-accent font-semibold uppercase tracking-wide border border-accent/25 rounded px-1.5 py-0.5">22.11.</span>
           </div>
           <p className="text-sm text-text-secondary leading-snug">
             Calendrier, effets domino, fourchettes de prix — ce qui attend les ménages européens et quand.

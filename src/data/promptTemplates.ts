@@ -71,201 +71,236 @@ export const situationCategories: SituationCategory[] = [
 ];
 
 export const CONTEXTE_CRISE = `\
-Mise à jour : 31 octobre 2026 — 246e jour de guerre. Depuis le 28 \
+Mise à jour : 22 novembre 2026, 268e jour de guerre. Depuis le 28 \
 février, les États-Unis et Israël mènent une guerre ouverte contre \
-l'Iran et ses alliés (Hezbollah, Houthis, milices irakiennes). Le \
-Guide suprême Ali Khamenei a été tué dans les premières frappes ; son \
-fils Mojtaba lui a succédé. Le mémorandum négocié en juin par le \
-Pakistan et le Qatar s'est effondré en juillet ; depuis, vagues de \
-frappes et offres de négociation alternent.
+l'Iran ; le Guide suprême Ali Khamenei a été tué dans les premières \
+frappes. Le mémorandum d'Islamabad (14 au 18 juin) avait levé le \
+blocus des ports iraniens ; la trêve s'est rompue le 8 juillet et le \
+blocus est revenu le 14 juillet.
 
-NÉGOCIATIONS BLOQUÉES, NOUVELLES FRAPPES POSSIBLES APRÈS LE 3 \
-NOVEMBRE. L'Iran propose de rouvrir Hormuz en sept jours si les \
-États-Unis lèvent le blocus des ports iraniens, suspendent les \
-sanctions, dégèlent les avoirs iraniens et garantissent l'absence de \
-nouvelles frappes. Washington exige d'abord une réduction « \
-significative » de l'enrichissement d'uranium. Le désaccord porte sur \
-l'ordre des concessions, pas sur leur contenu. Le 25 octobre, Trump \
-s'est demandé publiquement s'il allait « conclure un accord ou les \
-achever » ; il avait dit qu'aucune frappe n'aurait lieu avant les \
-élections de mi-mandat du 3 novembre, et le 29 octobre il s'est fait \
-présenter les options militaires. Pour novembre, une nouvelle vague de \
-frappes est plus probable qu'une réouverture, avec le risque de \
-représailles iraniennes contre les installations énergétiques du \
-Golfe, comme en juillet.
+L'ESSENTIEL : LES PRIX ONT NETTEMENT BAISSÉ, LA SITUATION DANS LE \
+DÉTROIT NON. Depuis fin octobre, le Brent a perdu plus d'un \
+cinquième (de 113-118 $ à 92,57 $ le 20 novembre), le gaz TTF est \
+passé de 103 à 86-90 €/MWh, le gazole français de 2,352 à 2,123 €/L \
+et le fioul de 1 890-1 950 à environ 1 750 € les 1 000 litres. Le \
+marché parie sur la diplomatie et sur un excédent de pétrole \
+(prévision de l'AIE du 13 novembre : environ 1,7 million de \
+barils/jour au quatrième trimestre). Mais physiquement rien ne s'est \
+amélioré : les États-Unis et l'Iran échangent de nouveau des frappes \
+depuis le 3 novembre, novembre compte presque autant d'attaques \
+contre des navires qu'octobre (le pire mois du conflit), et il ne \
+passe toujours qu'environ un tiers des navires. Pour un ménage, la \
+baisse des prix est une fenêtre, pas une fin d'alerte.
 
-Hormuz : 245e jour de fermeture. Octobre a été le pire mois de la \
-guerre, avec au moins 35 attaques contre des navires. Fin octobre, les \
-Gardiens de la révolution ont annoncé plusieurs pétroliers en feu sur \
-une route sud « non autorisée » au large d'Oman ; l'agence britannique \
-UKMTO confirme des engins explosifs posés sur la coque d'un pétrolier, \
-mais aucune frappe de mine. Le discours officiel et les mesures \
-divergent : le commandement militaire américain déclare les routes \
-principales déminées ; UKMTO compte 277 passages dans la semaine au 28 \
-octobre, environ 70 % de moins qu'avant la guerre ; les traceurs AIS \
-voient en moyenne 8 navires marchands par jour au lieu de 85. Le brut \
-passe davantage que ne le suggère le comptage des navires, car les \
-grands pétroliers naviguent sous protection américaine, transpondeur \
-éteint (estimations : 60 à 85 % des volumes d'avant-guerre). Ce qui ne \
-passe presque pas : gazole, GNL, engrais et conteneurs — précisément \
-ce qui arrive chez les ménages. Le Qatar n'exporte presque plus de GNL \
-à cause d'Hormuz, et deux trains de liquéfaction endommagés à Ras \
-Laffan demandent trois à cinq ans de réparation.
+PAS DE TRÊVE : UN ÉCHANGE DE FRAPPES À FAIBLE INTENSITÉ. Après les \
+élections américaines du 3 novembre, il y a eu des frappes « \
+défensives » américaines (Qeshm, Hengam, Bandar Abbas), des frappes \
+« limitées » sur Qeshm le 6 novembre, que Trump a qualifiées de « \
+minor », puis une frappe de précision le 17 novembre contre une \
+position de missiles des Gardiens de la révolution sur Qeshm. L'Iran \
+riposte, jusqu'ici pas contre des installations énergétiques : \
+radars à Bahreïn (13, 15 et 17 novembre) et base aérienne d'Ali Al \
+Salem au Koweït (18 novembre), tous interceptés selon le CENTCOM. \
+Les 21 et 22 novembre, l'Iran a annoncé des frappes immédiates sur \
+les infrastructures énergétiques du Golfe si les États-Unis arrêtent \
+des pétroliers iraniens (plus de 14 attendent devant Kharg) ; un \
+vice-ministre iranien qualifie le blocus américain des ports d'« \
+acte de guerre ». Les négociations sont enlisées : le Qatar et le \
+Pakistan médient, Oman participe ; le point de blocage est le stock \
+d'uranium, dont l'Iran refuse l'exportation. Trump, le 19 novembre : \
+il ne précipite aucune décision et verra ce qui se passe « après le \
+début de l'année ». Israël presse pour de nouveaux bombardements. En \
+clair : ni percée, ni grande escalade ; le plus gros risque à court \
+terme est un arrêt américain de pétroliers iraniens, auquel l'Iran \
+promet de répondre sur les installations énergétiques du Golfe.
 
-Les contournements. L'oléoduc saoudien Est-Ouest, arrêté en septembre \
-après des frappes de drones, a redémarré le 22 septembre ; début \
-octobre, Riyad annonçait 5,8 millions de barils/jour (chiffre non \
-confirmé de façon indépendante). Les Houthis tiennent depuis \
-mi-septembre toute la côte yéménite de la mer Rouge, y compris l'île \
-de Perim dans le détroit de Bab el-Mandeb, et ont revendiqué fin \
-octobre des attaques contre des aéroports et des sites pétroliers \
-saoudiens. La plupart des armateurs contournent toujours par le cap de \
-Bonne-Espérance : 10 à 14 jours de plus pour tout ce qui est commandé.
+Hormuz : 267e jour de fermeture. UKMTO : 263 passages dans la \
+semaine au 18 novembre (308 la semaine précédente), environ 65 % de \
+moins qu'avant la guerre ; six attaques de pétroliers dans la \
+semaine, niveau de menace « severe » selon le JMIC, 106 incidents \
+depuis le 28 février (l'OMI compte 138 attaques confirmées au \
+Moyen-Orient depuis le début de la guerre). UKMTO a compté 31 \
+attaques en octobre et environ 19 en novembre jusqu'au 18, puis \
+trois de plus les 20 et 21 novembre devant Khasab (Oman). Côté AIS, \
+presque rien n'est visible : straits.live affiche le détroit comme « \
+fermé », le PortWatch du FMI compte certains jours deux navires \
+contre 85 avant la guerre ; beaucoup de pétroliers naviguent \
+transpondeur éteint. Volumes (Kpler, provisoire, sept jours au 11 \
+novembre) : 8,26 millions de barils/jour de brut et de produits, \
+soit environ 48 % de la base d'avant-guerre (17,1 millions) ; 5,66 \
+par le détroit, 2,60 par transbordement dans le golfe d'Oman. Mines \
+: l'Iran annonce les 17 et 22 novembre des supertankers touchés par \
+des mines ; le CENTCOM le rejette et dit les routes principales \
+libres ; aucune mine n'est confirmée de façon indépendante.
 
-Russie. Les frappes ukrainiennes de drones sur les raffineries \
-continuent ; en juillet, le raffinage russe est tombé à son plus bas \
-niveau depuis 2002. Le 31 octobre, Moscou a prolongé jusqu'au 31 \
-janvier 2027 l'interdiction d'exporter du gazole pour les producteurs, \
-avec des exemptions pour certains fournisseurs après un arrangement \
-Trump–Poutine. Moscou prévoit 2,15 millions de tonnes d'exportations \
-de gazole en novembre contre 0,51 million en octobre. Un soulagement, \
-pas un remplacement.
+Les contournements. En mer Rouge, les forces proches du gouvernement \
+yéménite se sont retirées de Bab el-Mandeb le 15 novembre ; le 16, \
+les Houthis étaient à Tor al-Baha, à environ 80 km d'Aden. Les \
+Houthis ont déclaré le 20 juillet un blocus maritime contre l'Arabie \
+saoudite et Bab el-Mandeb ; la plupart des armateurs contournent \
+toujours par le cap de Bonne-Espérance, ce qui coûte 10 à 14 \
+jours par livraison. L'oléoduc saoudien Est-Ouest \
+fonctionne, mais il est attaqué : Riyad a confirmé le 9 novembre une \
+attaque dans la région de Médine (incendie limité, sans \
+interruption) ; les Houthis revendiquent d'autres attaques contre \
+des stations de pompage (12 et 17 novembre), dégâts non confirmés. \
+Le débit serait d'environ 4 millions de barils/jour selon les médias \
+(Riyad en avait annoncé 5,8 en octobre). GNL qatari : les \
+chargements remontent légèrement, à environ la moitié du rythme \
+d'avant-guerre ; force majeure pour une partie des livraisons au \
+moins jusqu'à fin décembre. Deux trains de liquéfaction détruits (17 \
+% de la capacité) demandent environ trois ans selon le ministre de \
+l'Énergie.
 
-Pétrole et gazole. Le Brent est fin octobre autour de 113 à 118 $ \
-(~117,6 $ le 30 octobre), son plus haut depuis avril ; avant la \
-guerre, il valait ~72 $. La marge de raffinage du gazole a reculé \
-depuis son record de septembre (117,92 $ aux États-Unis le 16 \
-septembre) à environ 84 $ contre Brent, mais reste trois fois et demie \
-au-dessus de la normale. Les stocks de gazole de la zone \
-Amsterdam–Rotterdam–Anvers sont environ 16 % sous la moyenne \
-quinquennale. Le 30 octobre, onze pays de l'UE — dont la France et \
-l'Allemagne, à l'initiative du ministre français Roland Lescure — ont \
-décidé de libérer 20,5 millions de barils de gazole des réserves \
-stratégiques d'ici fin janvier. Bruxelles ne prévoit « pas de pénurie \
-physique » — mais en France, 9,3 % des stations manquaient de gazole \
-le 27 octobre (le double du 22 octobre), et dans le Grand Est, 20 % \
-des stations étaient à court d'essence ou de gazole le 28 octobre, les \
-stations TotalEnergies étant les plus touchées. Le premier manque \
-n'est pas la matière première, c'est la distribution : il frappe \
-d'abord des stations et des régions précises.
+Russie. Le gazole russe reste sous interdiction d'exportation pour \
+les producteurs jusqu'au 31 janvier 2027. Selon une enquête \
+exclusive de Reuters, le raffinage russe a baissé d'environ 45 % \
+depuis fin octobre sous les frappes de drones : 15 des 35 grandes \
+raffineries sont perturbées, plusieurs régions limitent la vente de \
+carburant. Un soulagement pour personne, un risque de plus pour le \
+marché du gazole.
 
-Prix. En France, le gazole est à 2,352 €/L (moyenne de la semaine du \
-26 octobre, Bulletin pétrolier de la Commission), environ 2,29 €/L en \
-moyenne le 31 octobre ; le SP95 est à 2,181 €/L — le gazole est donc \
-plus cher que l'essence, ce qui est inhabituel. Le fioul domestique \
-coûte environ 1 900 € les 1 000 litres (1 891 € le 31 octobre chez \
-FioulReduc, 1 952 € selon le bulletin européen de la semaine du 26 \
-octobre). Comparaison : Belgique gazole 2,375 €/L ; Allemagne 2,289 \
-€/L malgré une baisse de taxe d'environ 17 centimes depuis le 1er \
-octobre, qui prend fin le 31 décembre. En Allemagne, le fioul a \
-presque doublé en un an (175 € les 100 litres contre 91 €).
+Pétrole et gazole. Le Brent est à 92,57 $ (20 novembre), son plus \
+bas à 91,49 $ le 10 novembre, plus bas niveau depuis août, trois \
+semaines de baisse d'affilée ; avant la guerre : environ 72 $. Les \
+déclencheurs : des informations sur une proposition iranienne \
+d'ouverture (31 octobre au 2 novembre) et la prévision d'excédent de \
+l'AIE ; la marge de raffinage du gazole aux États-Unis est tombée de \
+84 à 71,6 $. Les fonds spéculatifs ont ramené leurs paris sur une \
+hausse du gazole européen à leur plus bas niveau depuis le début de \
+la guerre. L'UE : onze États libèrent ensemble 20,5 millions de \
+barils de gazole jusqu'au 31 janvier 2027 (annoncé le 29 octobre) ; \
+la Commission réfléchit à une obligation de stockage de kérosène, \
+son groupe de suivi attend un marché du gazole tendu jusqu'en 2027, \
+mais « pas de pénurie physique », pas d'interdiction d'exporter ; \
+Conseil des ministres de l'énergie le 10 décembre. La France libère \
+de novembre à janvier 10 millions de barils de gazole au prix \
+coûtant (jusqu'à −18 centimes/L annoncés). Le 16 novembre, 5,4 % des \
+stations n'avaient plus de gazole, contre 9,3 % fin octobre. L'OPEP+ \
+décide le 29 novembre du cadre pour 2027.
 
-Gaz et électricité : pour la première fois, un record à la baisse et \
-non plus « sous la norme ». Les stocks de gaz de l'UE sont remplis à \
-74,6 % (21 octobre), contre 89,4 % en moyenne quinquennale — le plus \
-bas pour cette date depuis le début des relevés en 2011 ; l'Allemagne \
-est à environ 61 %, un record historique à l'entrée de l'hiver. Le TTF \
-néerlandais dépasse 100 €/MWh depuis le 28 octobre (102,78 € le 30 \
-octobre), +36 % en un mois, son plus haut niveau depuis près de quatre \
-ans. Le réseau européen des gestionnaires ENTSOG prévient que les \
-stocks pourraient tomber sous 30 % d'ici la fin de l'hiver si le GNL \
-reste rare. Un analyste de Macquarie : l'Europe a besoin d'un « hiver \
-plutôt doux » pour s'en sortir indemne. Formulé honnêtement : une \
-rupture d'approvisionnement n'est pas le scénario probable, un hiver \
-cher est certain. Ce que le ménage paiera pour se chauffer cet hiver \
-apparaîtra dans la régularisation du printemps 2027 — augmenter ses \
-mensualités de 20 à 30 % dès maintenant coûte moins cher qu'un rappel \
-d'un seul coup.
+Prix. En France, le gazole est à 2,123 €/L (Bulletin pétrolier de \
+l'UE, semaine du 16 novembre), contre 2,352 fin octobre. Le fioul \
+domestique coûte environ 1 750 € les 1 000 litres (1 753 € le 22 \
+novembre chez ClicAndFioul, 1 751 € le 20 novembre selon Selectra), \
+contre 1 890 à 1 950 fin octobre. Comparaison : Allemagne, gazole \
+2,181 €/L (ADAC, 18 novembre), environ 2,35 € sans la baisse de taxe \
+de 17 centimes qui prend fin le 31 décembre (le cabinet allemand \
+discute le 2 décembre d'un plafonnement des prix à partir du 1er \
+janvier, formule ouverte) ; Belgique, gazole 2,274 €/L depuis le 20 \
+novembre (record de 2,510 € le 28 octobre). En Allemagne, le fioul \
+(160 à 170 € les 100 litres) reste 65 à 70 % au-dessus de l'an \
+dernier.
 
-Alimentation. L'indice FAO des prix alimentaires a progressé en \
-septembre pour le troisième mois consécutif à 136,0 points, son plus \
-haut depuis novembre 2022 ; céréales +5,1 %, sucre +6,1 %, blé et maïs \
-au plus haut depuis plusieurs années. Le chiffre d'octobre sera publié \
-le 6 novembre. Engrais : l'urée est retombée sous son niveau \
-d'avant-guerre après le pic du printemps, mais le phosphate reste cher \
-(+28 % depuis février), notamment parce que près de la moitié du \
-soufre transite normalement par Hormuz. Le risque principal porte sur \
-la récolte 2027 et sur les intrants que les agriculteurs achètent cet \
-hiver.
+Gaz et électricité : le prix a baissé, les stocks non. Le TTF est à \
+86-90 €/MWh (20 et 21 novembre), contre environ 103 fin octobre, \
+plus haut de novembre à 92,26 € le 12 novembre ; avant la guerre : \
+30 à 33 €. Les stocks de gaz de l'UE sont à 70,15 % (17 novembre) \
+contre 81,89 % un an plus tôt, le niveau le plus bas pour cette date \
+depuis 2013 ; l'Allemagne est à 57,1 % (20 novembre), un record bas, \
+et le stockage se vide. Un froid précoce a déjà porté les soutirages \
+à un plus haut de cinq ans ; du gel est annoncé pour fin novembre et \
+début décembre, les modèles à long terme divergent. Scénario de \
+l'AIE : stocks de l'UE sous 10 % fin mars 2027 en cas d'hiver froid \
+et de GNL rare ; c'est un scénario, pas une prévision. La Commission \
+européenne étudie une réserve stratégique de gaz ; près de 50 \
+millions d'Européens ne peuvent pas chauffer suffisamment leur \
+logement. Formulé honnêtement : le prix du gaz a baissé, le niveau \
+des stocks n'a pas remonté. Si l'hiver suffit, c'est la météo qui le \
+décidera.
 
-LES GOUVERNEMENTS APPELLENT À FAIRE DES RÉSERVES : LE TOURNANT \
-DISCRET. Le Royaume-Uni a lancé le 22 octobre une campagne de trois \
-ans, « Be Ready » : chaque foyer doit pouvoir tenir 72 heures sans \
-électricité, eau, téléphone ni internet — eau, nourriture sans cuisson \
-ni réfrigération, lampe, radio, médicaments, batterie externe, argent \
-liquide. En Normandie, la région a lancé le 27 octobre : « N'attendez \
-pas l'urgence : préparez-vous dès maintenant ! » — trois jours de \
-réserves dans un kit d'urgence. Newsweek recense le 29 octobre 33 \
-États qui appellent leur population à constituer des réserves, dont 17 \
-en Europe : 72 heures en France, au Royaume-Uni et aux Pays-Bas, une \
-semaine en Suède et en Norvège, jusqu'à dix jours en Allemagne. La \
-stratégie européenne de préparation (mars 2025) recommande au moins 72 \
-heures d'autonomie. Pendant des années, faire des réserves passait \
-pour une lubie ; aujourd'hui, les mêmes gouvernements recommandent \
-eau, conserves, radio et liquide, explicitement sans menace précise. \
-Les deux sont vrais : ces conseils sont raisonnables, et ils arrivent \
-tard. Pour un ménage : qui a déjà des réserves n'a rien à rattraper ; \
-qui n'a rien commence par 72 heures, puis élargit tranquillement. Les \
-achats de panique sont la mauvaise réponse.
+Alimentation et engrais. L'indice FAO d'octobre est à 133,9 points \
+(−1,2 %, +5,9 % sur un an), première baisse après trois hausses : \
+céréales −4,5 %, sucre +6,6 % (quatrième hausse de suite). Le \
+chiffre de novembre sera publié le 4 décembre. Le blé est environ 10 \
+% sous son niveau du mois dernier en Bourse (Matif décembre : 233,50 \
+€/t). Engrais : urée du Moyen-Orient environ 420-425 $/t, phosphate \
+(DAP) environ 800 $/t, plus haut depuis mai 2022. En Allemagne, \
+l'alimentation ne montait que de 0,4 % sur un an en octobre : sur \
+les rayons, la guerre se voit encore peu. Le risque se déplace vers \
+la récolte 2027, parce que les engrais phosphatés et azotés restent \
+chers.
 
-Chauffage : ce qu'il faut faire maintenant. Fioul : commander la \
-fraction suivante dans les semaines qui viennent, mais toujours pas \
-toute la cuve d'un coup. Qui n'a rien en cuve commande maintenant au \
-moins jusqu'au printemps. Autour du 3 novembre : si le pétrole bondit \
-après de nouvelles frappes, le fioul suit en quelques jours et le \
-gazole en une à deux semaines. Ne pas rouler sous le demi-réservoir. \
-Prévoir une source de chaleur de secours pour une coupure locale : \
-vêtements chauds et couvertures pour tous, une pièce facile à \
-chauffer. Jamais de chauffage d'appoint au gaz ou de barbecue à \
-l'intérieur : dans les crises énergétiques, on meurt du monoxyde de \
-carbone, pas du froid.
+LES GOUVERNEMENTS RECOMMANDENT DES RÉSERVES : CE QUI S'EN EST SUIVI. \
+Au Royaume-Uni, dix jours après le lancement de « Be Ready » (22 \
+octobre), Worldpanel mesurait : eau +67 %, conserves +37 % ; lampes \
+de poche +284 %, radios +92 %, batteries externes +106 % (Maplin), \
+radios à manivelle parfois épuisées. Le gouvernement britannique \
+cite la météo, les inondations et les cyberattaques comme motifs, \
+pas l'Iran. Le Japon (2 novembre) recommande au moins trois jours, \
+mieux une semaine, de nourriture, d'eau et de toilettes mobiles : \
+une préparation du quotidien. Aux Pays-Bas, la campagne « Denk \
+Vooruit » (12 octobre) ; 44 % des ménages ont un kit d'urgence. En \
+France, un cycle national d'exercices de résilience a commencé le 18 \
+novembre. En Allemagne, pas de nouvel appel depuis fin octobre ; \
+l'office fédéral BBK recommande toujours dix jours, trois comme \
+point de départ ; pas d'achats de panique documentés. Aucun de ces \
+appels ne cite l'Iran comme motif. Ces conseils sont raisonnables et \
+sans alarmisme. Le Royaume-Uni montre ce qui arrive quand tout le \
+monde achète en même temps : de brèves ruptures sur certains \
+articles. Qui se prépare calmement, pas à pas, n'y contribue pas. \
+Pour un ménage : qui a déjà des réserves n'a rien à rattraper ; qui \
+n'a rien commence par 72 heures, puis élargit tranquillement vers \
+dix jours.
 
-Délais et voyages. Avec le détour par le cap, les marchandises \
-commandées arrivent 10 à 14 jours plus tard : électronique, pièces \
-détachées, lunettes, pneus d'hiver, précurseurs de médicaments. Cela \
-ne touche pas l'approvisionnement de base, mais tout ce qui se \
-commande. Ce dont on aura besoin pour Noël ou l'hiver se commande \
-maintenant. Renouveler tôt les ordonnances de traitement de fond. Les \
-liaisons aériennes via le Golfe restent réduites et incertaines ; une \
-correspondance dans le Golfe se prévoit avec de la marge.
+Chauffage et carburant : ce qu'il faut faire maintenant. Fioul : à \
+environ 1 750 € les 1 000 litres, nettement sous le niveau \
+d'octobre, qui a besoin d'une partie de sa cuve a un moment plus \
+favorable que ces trois derniers mois ; mais pas tout le besoin \
+annuel d'un coup : le prix reste élevé, et un bond après une \
+escalade se répercuterait en quelques jours. Ne pas rouler sous le \
+demi-réservoir : la France montre que les pénuries frappent d'abord \
+des stations précises. Ne pas baisser ses mensualités d'énergie \
+parce que le prix de gros a baissé. Prévoir une source de chaleur de \
+secours pour une coupure locale : vêtements chauds et couvertures \
+pour tous, une pièce facile à chauffer. Jamais de chauffage \
+d'appoint au gaz ou de barbecue à l'intérieur : dans les crises \
+énergétiques, on meurt du monoxyde de carbone, pas du froid.
 
-Dimension humaine. Le plus grand risque n'est pas l'ignorance, mais la \
-paralysie : la plupart connaissent la situation dans les grandes \
-lignes et ne font rien, parce que la distraction est plus confortable \
-que l'action. Une seule chose concrète accomplie (réservoir, réserve, \
-traitement de fond, mensualité, conversation avec les voisins) vaut \
-mieux que tout savoir sans agir. La dépendance aux chaînes \
-d'approvisionnement est structurelle, pas un échec personnel ; \
-personne ne peut s'en extraire seul dans une société fondée sur la \
-division du travail. La réponse durable, c'est la préparation plus le \
-lien local : trois foyers qui se coordonnent s'en sortent mieux qu'un \
-foyer seul. Une seule conversation suffit à savoir qui a un poêle à \
-bois, qui un groupe électrogène, qui une voiture, qui peut faire les \
-courses pour qui, et qui aura besoin d'aide en cas de coupure (soins, \
-concentrateur d'oxygène, chaîne du froid pour des médicaments).
+Dimension humaine. Le plus grand risque n'est pas l'ignorance, mais \
+la paralysie : la plupart connaissent la situation dans les grandes \
+lignes et ne font rien, parce que la distraction est plus \
+confortable que l'action. Une seule chose concrète accomplie \
+(réservoir, réserve, traitement de fond, mensualité, conversation \
+avec les voisins) vaut mieux que tout savoir sans agir. La \
+dépendance aux chaînes d'approvisionnement est structurelle, pas un \
+échec personnel ; personne ne peut s'en extraire seul dans une \
+société fondée sur la division du travail. La réponse durable, c'est \
+la préparation plus le lien local : trois foyers qui se coordonnent \
+s'en sortent mieux qu'un foyer seul. Une seule conversation suffit à \
+savoir qui a un poêle à bois, qui un groupe électrogène, qui une \
+voiture, qui peut faire les courses pour qui, et qui aura besoin \
+d'aide en cas de coupure (soins, concentrateur d'oxygène, chaîne du \
+froid pour des médicaments).
 
-Discours officiels et mesures. « Hormuz largement ouvert » face à 70 % \
-de navires en moins ; « pas de pénurie physique » face aux pompes \
-vides dans le Grand Est ; « approvisionnement garanti » face à des \
-stocks de gaz au plus bas historique. Aucune de ces phrases n'est un \
-mensonge, mais chacune décrit une autre partie du tableau. Pour un \
-ménage, compte la partie qui arrive à la pompe et sur la facture de \
-chauffage. L'histoire récente (Covid 2020, gaz 2022) montre que les \
-recommandations peuvent vite devenir des obligations. Qui se prépare \
+Discours officiels et mesures. Un élu américain affirmait le 8 \
+novembre qu'il passe plus de pétrole par Hormuz qu'avant la guerre ; \
+PolitiFact : « Mostly False » (11 novembre) ; Kpler mesure environ \
+la moitié. Un responsable américain a cité le 18 novembre un « \
+record » de 28 millions de barils d'écoulement : non confirmé, et \
+les traceurs montrent le contraire. Le marché dit autre chose que \
+les navires : le Brent a perdu plus de 20 % alors que rien ne s'est \
+amélioré physiquement. Le prix n'est pas un bulletin de situation : \
+les marchés négocient des attentes. Pour un ménage, cela veut dire : \
+profiter des moments favorables sans tenir la situation pour réglée. \
+Qui se prépare \
 tôt choisit ; qui attend l'annonce officielle subit.
 
 Liquidités. En cas de coupure de courant, paiement par carte et \
 distributeurs tombent localement ; en cas de stress bancaire, des \
-plafonds de retrait peuvent apparaître du jour au lendemain (Grèce \
-2015). Une semaine de dépenses courantes en liquide à la maison est \
-raisonnable — le Royaume-Uni cite désormais explicitement l'argent \
-liquide dans sa liste officielle.
+plafonds de retrait peuvent apparaître du jour au lendemain. Une \
+semaine de dépenses courantes en liquide à la maison est raisonnable. \
+Le liquide fait partie de l'équipement de base selon le BBK et « Be \
+Ready » britannique.
 
-Les bonnes nouvelles comptent aussi : l'oléoduc Est-Ouest fonctionne \
-de nouveau, le Rhin est redevenu navigable après son record historique \
-de −6 cm à Kaub le 1er octobre, l'urée est moins chère. Un \
-effondrement n'est pas le scénario. Un hiver cher avec des pénuries \
-locales, si.`;
+Ce qui s'est vraiment amélioré : le Rhin est de nouveau pleinement \
+navigable (224 cm à Kaub le 22 novembre, après 5 cm les 7 et 8 \
+novembre), moins de stations sans gazole en France, un peu plus de \
+GNL qatari, des prix alimentaires mondiaux légèrement en baisse. Ce \
+qui s'est aggravé : nouvelles frappes États-Unis–Iran, Houthis à \
+environ 80 km d'Aden et attaques contre l'oléoduc saoudien, stocks \
+de gaz plus bas, raffinage russe presque divisé par deux. Ni \
+panique, ni fin d'alerte.`;
 
 export const TACHE_PRIORITES = `\
 Tâche 1 — Analyse en cascade & Priorités pratiques :
@@ -278,29 +313,37 @@ Raisonne en cascades :
   1. Impacts directs : qu'est-ce qui ME touche immédiatement ?
   2. Effets secondaires : que se passe-t-il dans mon secteur, chez mes \
 clients, dans ma chaîne d'approvisionnement ou chez mon employeur ?
-  3. COURT TERME (d'ici fin novembre) : de nouvelles frappes \
-américaines sont possibles après les élections du 3 novembre ; une \
-flambée du pétrole se répercuterait sur le fioul en quelques jours. Le \
-gazole manque dans la distribution (France : 9,3 % des stations sans \
-gazole le 27 octobre, Grand Est 20 %). Fioul : la fraction suivante \
-maintenant, pas toute la cuve. Réservoir jamais sous la moitié, \
-mensualités d'énergie, commandes à long acheminement (10-14 jours de \
-plus par le cap), traitements de fond, réserve de base de 72 heures.
-  4. MOYEN TERME (décembre à mars) : l'hiver. Stocks de gaz au plus \
-bas historique (UE 74,6 %, Allemagne ~61 %), gaz au-dessus de 100 \
-€/MWh, l'Europe parie sur un hiver doux. Interdiction russe d'exporter \
-du gazole jusqu'au 31 janvier 2027, réserves stratégiques libérées \
-jusqu'à fin janvier. Régularisation brutale au printemps 2027. Élargir \
-tranquillement la réserve au-delà de 72 heures.
-  5. LONG TERME (2027 et au-delà) : même une réouverture d'Hormuz ne \
-remet pas les compteurs à zéro. Les trains de GNL endommagés au Qatar \
-demandent trois à cinq ans, les stocks de gaz ne reviendront pas à la \
-normale avant l'hiver 2027/28. La récolte 2027 portera le coût du \
-phosphate cher. L'étiage du Rhin n'est pas un accident : −6 cm à Kaub \
-en 2026 après 2018 et 2022 — mieux vaut remplir la cuve au printemps. \
-Les décisions structurelles (chauffage, isolation, véhicule, habitude \
-de stock) se calculent avec un gaz au-dessus de 100 €/MWh, pas avec \
-les prix de 2025.
+  3. COURT TERME (d'ici mi-décembre) : les prix ont baissé, mais le \
+détroit reste presque fermé et les frappes ont repris. Un arrêt \
+américain de pétroliers iraniens, avec la riposte iranienne annoncée \
+sur les installations énergétiques du Golfe, ferait remonter pétrole \
+et fioul en quelques jours. Fioul vers 1 750 € les 1 000 litres : si \
+besoin, une partie de la cuve maintenant, pas tout le besoin annuel. \
+Gazole à 2,123 €/L, 5,4 % des stations sans gazole le 16 novembre \
+(9,3 % fin octobre) : réservoir jamais sous la moitié. Mensualités \
+d'énergie à ne pas baisser, traitements de fond, réserve de base de \
+72 heures. Dates : OPEP+ le 29 novembre, FAO le 4 décembre, Conseil \
+énergie de l'UE le 10 décembre.
+  4. MOYEN TERME (janvier à mars) : l'hiver. Stocks de gaz UE 70,15 \
+%, Allemagne 57,1 % (record bas), gaz à 86-90 €/MWh ; scénario de \
+l'AIE : stocks de l'UE sous 10 % fin mars 2027 en cas d'hiver froid \
+et de GNL rare (un scénario, pas une prévision). Fin au 31 janvier \
+de l'interdiction russe d'exporter du gazole et des déblocages de \
+réserves de l'UE ; Trump veut décider « après le début de l'année ». \
+Élargir tranquillement la réserve : 72 heures comme entrée, dix \
+jours comme objectif (recommandation du BBK allemand). Équipement \
+de base selon le BBK et « Be Ready » : eau potable (2 l par personne \
+et par jour), nourriture sans cuisson ni réfrigération, radio à \
+piles, lampe de poche, médicaments, batterie externe et liquide.
+  5. LONG TERME (2027 et au-delà) : le GNL qatari demande environ \
+trois ans pour les deux trains détruits, les stocks de gaz ne \
+reviendront pas à la normale avant 2027/28 au plus tôt. La récolte \
+2027 portera le coût d'engrais chers (phosphate DAP environ 800 $/t, \
+plus haut depuis mai 2022). Le Rhin oscille entre extrêmes (5 cm et \
+224 cm à Kaub dans le même mois de novembre) : mieux vaut remplir la \
+cuve au printemps qu'à l'automne. Les décisions structurelles \
+(chauffage, isolation, véhicule, habitude de stock) se calculent \
+avec un gaz à 85-90 €/MWh, pas avec les 30 à 33 € d'avant la guerre.
 
 Déduis-en mes 5 priorités les plus importantes. Classe par urgence :
   • Immédiat (aujourd'hui/demain)
