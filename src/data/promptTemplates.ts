@@ -71,17 +71,14 @@ export const situationCategories: SituationCategory[] = [
 ];
 
 export const CONTEXTE_CRISE = `\
-Mise à jour : 22 novembre 2026, 268e jour de guerre. Depuis le 28 \
+Mise à jour : 27 novembre 2026, 273e jour de guerre. Depuis le 28 \
 février, les États-Unis et Israël mènent une guerre ouverte contre \
 l'Iran ; le Guide suprême Ali Khamenei a été tué dans les premières \
 frappes. Le mémorandum d'Islamabad (14 au 18 juin) avait levé le \
 blocus des ports iraniens ; la trêve s'est rompue le 8 juillet et le \
 blocus est revenu le 14 juillet.
 
-L'ESSENTIEL : LES PRIX ONT NETTEMENT BAISSÉ, LA SITUATION DANS LE \
-DÉTROIT NON. Depuis fin octobre, le Brent a perdu plus d'un \
-cinquième (de 113-118 $ à 92,57 $ le 20 novembre), le gaz TTF est \
-passé de 103 à 86-90 €/MWh, le gazole français de 2,352 à 2,123 €/L \
+L'ESSENTIEL : LES PRIX BAISSENT, POUR L'INSTANT : À LA POMPE C'EST MOINS CHER, DANS LE GOLFE ÇA SE TEND À NOUVEAU. Depuis fin octobre, le Brent a nettement reculé (de 113-118 $ à 97,61 $ le 27 novembre), mais il remonte depuis quatre jours (environ +6 % sur la semaine) ; le gaz TTF est passé de 103 à environ 82 €/MWh, le gazole français de 2,352 à 2,123 €/L \
 et le fioul de 1 890-1 950 à environ 1 750 € les 1 000 litres. Le \
 marché parie sur la diplomatie et sur un excédent de pétrole \
 (prévision de l'AIE du 13 novembre : environ 1,7 million de \
@@ -89,8 +86,7 @@ barils/jour au quatrième trimestre). Mais physiquement rien ne s'est \
 amélioré : les États-Unis et l'Iran échangent de nouveau des frappes \
 depuis le 3 novembre, novembre compte presque autant d'attaques \
 contre des navires qu'octobre (le pire mois du conflit), et il ne \
-passe toujours qu'environ un tiers des navires. Pour un ménage, la \
-baisse des prix est une fenêtre, pas une fin d'alerte.
+passe toujours qu'environ un tiers des navires. Pour un ménage, la baisse des prix est une fenêtre qui se referme, pas une fin d'alerte. Cette semaine : frappe houthie sur la raffinerie saoudienne de Jazan, drone au Koweït, mines annoncées.
 
 PAS DE TRÊVE : UN ÉCHANGE DE FRAPPES À FAIBLE INTENSITÉ. Après les \
 élections américaines du 3 novembre, il y a eu des frappes « \
@@ -109,12 +105,12 @@ acte de guerre ». Les négociations sont enlisées : le Qatar et le \
 Pakistan médient, Oman participe ; le point de blocage est le stock \
 d'uranium, dont l'Iran refuse l'exportation. Trump, le 19 novembre : \
 il ne précipite aucune décision et verra ce qui se passe « après le \
-début de l'année ». Israël presse pour de nouveaux bombardements. En \
+début de l'année ». Israël presse pour de nouveaux bombardements. Cette semaine : drone au Koweït le 26 novembre (deux civils italiens tués, le Koweït tient l'Iran pour responsable) ; ordre du CENTCOM du 18 novembre contre les transbordements des forceurs de blocus, et le 26 novembre un avion américain a mis hors de combat le cargo « Pacific Archer » dans le golfe d'Oman ; les pourparlers de Doha n'ont pas produit de percée. En \
 clair : ni percée, ni grande escalade ; le plus gros risque à court \
 terme est un arrêt américain de pétroliers iraniens, auquel l'Iran \
 promet de répondre sur les installations énergétiques du Golfe.
 
-Hormuz : 267e jour de fermeture. UKMTO : 263 passages dans la \
+Hormuz : 272e jour de fermeture. UKMTO : 263 passages dans la \
 semaine au 18 novembre (308 la semaine précédente), environ 65 % de \
 moins qu'avant la guerre ; six attaques de pétroliers dans la \
 semaine, niveau de menace « severe » selon le JMIC, 106 incidents \
@@ -129,8 +125,7 @@ transpondeur éteint. Volumes (Kpler, provisoire, sept jours au 11 \
 novembre) : 8,26 millions de barils/jour de brut et de produits, \
 soit environ 48 % de la base d'avant-guerre (17,1 millions) ; 5,66 \
 par le détroit, 2,60 par transbordement dans le golfe d'Oman. Mines \
-: l'Iran annonce les 17 et 22 novembre des supertankers touchés par \
-des mines ; le CENTCOM le rejette et dit les routes principales \
+: l'Iran annonce les 17 et 22 novembre des supertankers touchés par des mines, et les Gardiens de la révolution signalent des explosions de mines sur des pétroliers du 24 au 26 novembre ; le CENTCOM le rejette et dit les routes principales \
 libres ; aucune mine n'est confirmée de façon indépendante.
 
 Les contournements. En mer Rouge, les forces proches du gouvernement \
@@ -144,8 +139,7 @@ fonctionne, mais il est attaqué : Riyad a confirmé le 9 novembre une \
 attaque dans la région de Médine (incendie limité, sans \
 interruption) ; les Houthis revendiquent d'autres attaques contre \
 des stations de pompage (12 et 17 novembre), dégâts non confirmés. \
-Le débit serait d'environ 4 millions de barils/jour selon les médias \
-(Riyad en avait annoncé 5,8 en octobre). GNL qatari : les \
+Le débit serait d'environ 4 millions de barils/jour selon les médias (Riyad en avait annoncé 5,8 en octobre). Les Houthis ont aussi attaqué la raffinerie saoudienne de Jazan, sur la mer Rouge, un temps partiellement à l'arrêt. GNL qatari : les \
 chargements remontent légèrement, à environ la moitié du rythme \
 d'avant-guerre ; force majeure pour une partie des livraisons au \
 moins jusqu'à fin décembre. Deux trains de liquéfaction détruits (17 \
@@ -160,10 +154,7 @@ raffineries sont perturbées, plusieurs régions limitent la vente de \
 carburant. Un soulagement pour personne, un risque de plus pour le \
 marché du gazole.
 
-Pétrole et gazole. Le Brent est à 92,57 $ (20 novembre), son plus \
-bas à 91,49 $ le 10 novembre, plus bas niveau depuis août, trois \
-semaines de baisse d'affilée ; avant la guerre : environ 72 $. Les \
-déclencheurs : des informations sur une proposition iranienne \
+Pétrole et gazole. Le Brent est à 97,61 $ (27 novembre), quatrième hausse de suite, environ +6 % sur la semaine, après un plus bas à 91,49 $ le 10 novembre, plus bas niveau depuis août ; avant la guerre : environ 72 $. Le nouveau rebond vient des attaques contre des installations saoudiennes et des annonces de mines. La baisse précédente avait pour déclencheurs : des informations sur une proposition iranienne \
 d'ouverture (31 octobre au 2 novembre) et la prévision d'excédent de \
 l'AIE ; la marge de raffinage du gazole aux États-Unis est tombée de \
 84 à 71,6 $. Les fonds spéculatifs ont ramené leurs paris sur une \
@@ -183,24 +174,14 @@ Prix. En France, le gazole est à 2,123 €/L (Bulletin pétrolier de \
 l'UE, semaine du 16 novembre), contre 2,352 fin octobre. Le fioul \
 domestique coûte environ 1 750 € les 1 000 litres (1 753 € le 22 \
 novembre chez ClicAndFioul, 1 751 € le 20 novembre selon Selectra), \
-contre 1 890 à 1 950 fin octobre. Comparaison : Allemagne, gazole \
-2,181 €/L (ADAC, 18 novembre), environ 2,35 € sans la baisse de taxe \
-de 17 centimes qui prend fin le 31 décembre (le cabinet allemand \
-discute le 2 décembre d'un plafonnement des prix à partir du 1er \
-janvier, formule ouverte) ; Belgique, gazole 2,274 €/L depuis le 20 \
-novembre (record de 2,510 € le 28 octobre). En Allemagne, le fioul \
-(160 à 170 € les 100 litres) reste 65 à 70 % au-dessus de l'an \
-dernier.
+contre 1 890 à 1 950 fin octobre. Comparaison : Allemagne, gazole 2,085 €/L (ADAC, 25 novembre), environ 2,26 € sans la baisse de taxe \
+de 17 centimes qui prend fin le 31 décembre (le cabinet allemand décide le 2 décembre d'un plafonnement des prix à partir du 1er janvier ; des experts s'attendent à un carburant plus cher en 2027 malgré le plafond) ; Belgique, gazole 2,274 €/L depuis le 20 \
+novembre (record de 2,510 € le 28 octobre). En Allemagne, le fioul (environ 157 € les 100 litres le 27 novembre) reste très au-dessus de l'an dernier (environ 91 €).
 
-Gaz et électricité : le prix a baissé, les stocks non. Le TTF est à \
-86-90 €/MWh (20 et 21 novembre), contre environ 103 fin octobre, \
-plus haut de novembre à 92,26 € le 12 novembre ; avant la guerre : \
-30 à 33 €. Les stocks de gaz de l'UE sont à 70,15 % (17 novembre) \
-contre 81,89 % un an plus tôt, le niveau le plus bas pour cette date \
-depuis 2013 ; l'Allemagne est à 57,1 % (20 novembre), un record bas, \
-et le stockage se vide. Un froid précoce a déjà porté les soutirages \
+Gaz et électricité : le prix a baissé, les stocks non. Le TTF est à environ 82 €/MWh (27 novembre), contre environ 103 fin octobre, plus haut de novembre à 92,26 € le 12 novembre, parce que les modèles météo deviennent plus doux et que le vent souffle davantage ; avant la guerre : \
+30 à 33 €. Les stocks de gaz de l'UE sont à 67,8 % (24 novembre) ; le 17 novembre, 70,15 % contre 81,89 % un an plus tôt, le niveau le plus bas pour cette date depuis 2013 ; l'Allemagne est à 55,3 % (24 novembre, BDEW), contre environ 68 % un an plus tôt, un record bas, et le stockage se vide. Un froid précoce a déjà porté les soutirages \
 à un plus haut de cinq ans ; du gel est annoncé pour fin novembre et \
-début décembre, les modèles à long terme divergent. Scénario de \
+début décembre, les modèles à long terme divergent. Le service météo allemand (DWD) attend pour décembre à février un hiver plutôt doux, avec du froid surtout en fin d'hiver ; la plus précoce perturbation du vortex polaire date du 11 novembre. L'hiver dernier, le stockage allemand est passé de 75 % (1er novembre 2025) à 22 % (mi-février 2026) ; cette année il est parti de 61 %. Scénario de \
 l'AIE : stocks de l'UE sous 10 % fin mars 2027 en cas d'hiver froid \
 et de GNL rare ; c'est un scénario, pas une prévision. La Commission \
 européenne étudie une réserve stratégique de gaz ; près de 50 \
@@ -279,8 +260,7 @@ PolitiFact : « Mostly False » (11 novembre) ; Kpler mesure environ \
 la moitié. Un responsable américain a cité le 18 novembre un « \
 record » de 28 millions de barils d'écoulement : non confirmé, et \
 les traceurs montrent le contraire. Le marché dit autre chose que \
-les navires : le Brent a perdu plus de 20 % alors que rien ne s'est \
-amélioré physiquement. Le prix n'est pas un bulletin de situation : \
+les navires : le Brent a nettement reculé depuis fin octobre alors que rien ne s'est amélioré physiquement. Le prix n'est pas un bulletin de situation : \
 les marchés négocient des attentes. Pour un ménage, cela veut dire : \
 profiter des moments favorables sans tenir la situation pour réglée. \
 Qui se prépare \
@@ -293,11 +273,8 @@ semaine de dépenses courantes en liquide à la maison est raisonnable. \
 Le liquide fait partie de l'équipement de base selon le BBK et « Be \
 Ready » britannique.
 
-Ce qui s'est vraiment amélioré : le Rhin est de nouveau pleinement \
-navigable (224 cm à Kaub le 22 novembre, après 5 cm les 7 et 8 \
-novembre), moins de stations sans gazole en France, un peu plus de \
-GNL qatari, des prix alimentaires mondiaux légèrement en baisse. Ce \
-qui s'est aggravé : nouvelles frappes États-Unis–Iran, Houthis à \
+Ce qui s'est vraiment amélioré : le Rhin reste navigable (188 cm à Kaub le 27 novembre, 224 cm le 22, après 5 cm les 7 et 8 novembre), moins de stations sans gazole en France, un peu plus de \
+GNL qatari, des prix alimentaires mondiaux légèrement en baisse. Ce qui s'est aggravé : nouvelles frappes États-Unis–Iran, frappe sur la raffinerie de Jazan, drone au Koweït, mines annoncées, Houthis à \
 environ 80 km d'Aden et attaques contre l'oléoduc saoudien, stocks \
 de gaz plus bas, raffinage russe presque divisé par deux. Ni \
 panique, ni fin d'alerte.`;
@@ -314,7 +291,7 @@ Raisonne en cascades :
   2. Effets secondaires : que se passe-t-il dans mon secteur, chez mes \
 clients, dans ma chaîne d'approvisionnement ou chez mon employeur ?
   3. COURT TERME (d'ici mi-décembre) : les prix ont baissé, mais le \
-détroit reste presque fermé et les frappes ont repris. Un arrêt \
+détroit reste presque fermé et les frappes ont repris ; le Brent remonte (97,61 $ le 27 novembre). Un arrêt \
 américain de pétroliers iraniens, avec la riposte iranienne annoncée \
 sur les installations énergétiques du Golfe, ferait remonter pétrole \
 et fioul en quelques jours. Fioul vers 1 750 € les 1 000 litres : si \
@@ -324,8 +301,7 @@ Gazole à 2,123 €/L, 5,4 % des stations sans gazole le 16 novembre \
 d'énergie à ne pas baisser, traitements de fond, réserve de base de \
 72 heures. Dates : OPEP+ le 29 novembre, FAO le 4 décembre, Conseil \
 énergie de l'UE le 10 décembre.
-  4. MOYEN TERME (janvier à mars) : l'hiver. Stocks de gaz UE 70,15 \
-%, Allemagne 57,1 % (record bas), gaz à 86-90 €/MWh ; scénario de \
+  4. MOYEN TERME (janvier à mars) : l'hiver. Stocks de gaz UE 67,8 %, Allemagne 55,3 % (record bas), gaz à environ 82 €/MWh ; le DWD attend un hiver plutôt doux, avec du froid surtout en fin d'hiver ; scénario de \
 l'AIE : stocks de l'UE sous 10 % fin mars 2027 en cas d'hiver froid \
 et de GNL rare (un scénario, pas une prévision). Fin au 31 janvier \
 de l'interdiction russe d'exporter du gazole et des déblocages de \
@@ -339,11 +315,12 @@ piles, lampe de poche, médicaments, batterie externe et liquide.
 trois ans pour les deux trains détruits, les stocks de gaz ne \
 reviendront pas à la normale avant 2027/28 au plus tôt. La récolte \
 2027 portera le coût d'engrais chers (phosphate DAP environ 800 $/t, \
-plus haut depuis mai 2022). Le Rhin oscille entre extrêmes (5 cm et \
-224 cm à Kaub dans le même mois de novembre) : mieux vaut remplir la \
+plus haut depuis mai 2022). Le Rhin oscille entre extrêmes (de 5 cm à 224 cm à Kaub en novembre, 188 cm le 27) : mieux vaut remplir la \
 cuve au printemps qu'à l'automne. Les décisions structurelles \
 (chauffage, isolation, véhicule, habitude de stock) se calculent \
-avec un gaz à 85-90 €/MWh, pas avec les 30 à 33 € d'avant la guerre.
+avec un gaz à 80-90 €/MWh, pas avec les 30 à 33 € d'avant la guerre.
+
+Notre évaluation : planifiez 2027 avec une énergie chère. Le plus gros risque est aujourd'hui le Golfe, pas l'hiver. Si l'oléoduc saoudien vers Yanbu (le plus grand contournement d'Hormuz, environ 4 % du pétrole mondial) tombait en panne, fioul et gazole monteraient en quelques jours. Fioul : une partie de la cuve jusqu'au printemps maintenant, pas le besoin annuel.
 
 Déduis-en mes 5 priorités les plus importantes. Classe par urgence :
   • Immédiat (aujourd'hui/demain)
