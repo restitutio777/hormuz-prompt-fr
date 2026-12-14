@@ -6,7 +6,7 @@ import SituationSelector from './SituationSelector';
 const CONTEXT_ITEMS = [
   {
     label: 'Fioul : une fenêtre plus favorable, mais pas toute la cuve',
-    text: 'Le fioul domestique coûte environ 1 750 € les 1 000 litres (22 novembre), contre 1 890 à 1 950 € fin octobre : qui a besoin d\u2019une partie de sa cuve a un moment plus favorable que ces trois derniers mois. Mais le prix reste élevé, et si les États-Unis arrêtent des pétroliers iraniens, l\u2019Iran promet des frappes sur les installations énergétiques du Golfe : le fioul suivrait en quelques jours. Le Rhin est de nouveau pleinement navigable (224 cm à Kaub le 22 novembre, après 5 cm début novembre) : la surprime logistique a disparu, celle de la guerre reste. D\u2019où : une partie de la cuve maintenant, pas tout le besoin annuel d\u2019un coup.',
+    text: 'Le fioul domestique coûte environ 1 570 € les 1 000 litres (mi-décembre), contre 1 890 à 1 950 € fin octobre : qui a besoin d\u2019une partie de sa cuve a un moment plus favorable que ces trois derniers mois. Mais le prix reste élevé, et le pétrole ne baisse que sur l\u2019espoir d\u2019une détente, pas sur la paix : deux méthaniers ont été touchés début décembre et l\u2019Arabie saoudite est en guerre ouverte contre les Houthis ; le fioul suivrait en quelques jours. Le Rhin est de nouveau navigable (217 cm à Kaub le 15 décembre, après un creux à 74 cm le 8 décembre) : la surprime logistique a disparu, celle de la guerre reste. D\u2019où : une partie de la cuve maintenant, pas tout le besoin annuel d\u2019un coup.',
     action: '→ Une partie de la cuve maintenant, pas toute',
   },
   {
@@ -16,17 +16,17 @@ const CONTEXT_ITEMS = [
   },
   {
     label: 'Gazole : moins de pompes vides, un prix en baisse',
-    text: 'Le gazole coûte 2,123 €/L (semaine du 16 novembre), contre 2,352 € fin octobre. Le 16 novembre, 5,4 % des stations françaises manquaient de gazole, contre 9,3 % fin octobre. La France libère de novembre à janvier 10 millions de barils de gazole au prix coûtant ; onze États de l\u2019UE en libèrent 20,5 millions jusqu\u2019au 31 janvier. Bruxelles ne voit « pas de pénurie physique », mais son groupe de suivi attend un marché du gazole tendu jusqu\u2019en 2027. Le manque frappe d\u2019abord la distribution, station par station. Un bond du pétrole après une escalade se verrait vite à la pompe.',
+    text: 'Le gazole coûte 1,972 €/L et le SP95-E10 1,899 €/L (14 décembre, prix-carburants.gouv.fr), contre 2,146 € de gazole le 19 novembre et 2,352 € fin octobre. Le 16 novembre, 5,4 % des stations françaises manquaient de gazole, contre 9,3 % fin octobre. La France libère de novembre à janvier 10 millions de barils de gazole au prix coûtant ; onze États de l\u2019UE en libèrent 20,5 millions jusqu\u2019au 31 janvier. Bruxelles ne voit « pas de pénurie physique », mais son groupe de suivi attend un marché du gazole tendu jusqu\u2019en 2027. Le manque frappe d\u2019abord la distribution, station par station. En Belgique, le prix maximal du gazole est de 2,066 €/L depuis le 15 décembre, le plus bas depuis mi-juillet. Un bond du pétrole après une escalade se verrait vite à la pompe.',
     action: '→ Ne pas rouler sous le demi-réservoir',
   },
   {
-    label: 'Le gaz est moins cher, les stocks ne sont pas remontés',
-    text: 'Le TTF est à 86-90 €/MWh, contre ~103 fin octobre, mais avant la guerre il valait 30 à 33 €. Les stocks de gaz de l\u2019UE sont à 70,15 % (17 novembre) contre 81,89 % un an plus tôt, le plus bas pour cette date depuis 2013 ; l\u2019Allemagne est à 57,1 %, un record bas, et le stockage se vide. Du gel est annoncé pour fin novembre ; les modèles à long terme divergent. Scénario de l\u2019AIE : stocks de l\u2019UE sous 10 % fin mars 2027 en cas d\u2019hiver froid et de GNL rare, un scénario et non une prévision. Si l\u2019hiver suffit, c\u2019est la météo qui le décidera.',
+    label: 'Le gaz est moins cher, les stocks ont encore baissé',
+    text: 'Le TTF est à environ 73 €/MWh (14 décembre), contre ~103 fin octobre, mais avant la guerre il valait 30 à 33 €. Les stocks de gaz de l\u2019UE sont à environ 58 % ; l\u2019Allemagne est à environ 45 % (10 décembre) contre 63 % un an plus tôt, le niveau le plus bas pour cette date depuis dix ans, et le stockage se vide : dix points perdus en deux semaines, plus lentement dans un décembre doux. Si le reste de l\u2019hiver ressemble au dernier, les stocks allemands seraient presque vides à la mi-février. Scénario de l\u2019AIE : stocks de l\u2019UE sous 10 % fin mars 2027 en cas d\u2019hiver froid et de GNL rare, un scénario et non une prévision. Si l\u2019hiver suffit, c\u2019est la météo qui le décidera.',
     action: '→ Ne pas baisser ses mensualités d\u2019énergie',
   },
   {
     label: 'Hormuz : ce que disent les gouvernements et ce que mesurent les données',
-    text: 'Un élu américain affirmait le 8 novembre qu\u2019il passe plus de pétrole par Hormuz qu\u2019avant la guerre ; PolitiFact : « Mostly False ». Kpler mesure environ la moitié (8,26 millions de barils/jour, 48 % de la base d\u2019avant-guerre). L\u2019agence britannique UKMTO compte 263 passages dans la semaine au 18 novembre, environ 65 % de moins qu\u2019avant la guerre ; il y a eu 31 attaques en octobre et environ 19 en novembre jusqu\u2019au 18, plus trois autres les 20 et 21. Le Brent a pourtant perdu plus de 20 %, à 92,57 $ (contre ~72 $ avant la guerre) : le marché parie sur la diplomatie et sur un excédent de pétrole, pas sur ce que mesurent les navires. Les États-Unis et l\u2019Iran échangent des frappes depuis le 3 novembre ; Trump annonce sa prochaine décision « après le début de l\u2019année ».',
+    text: 'Un élu américain affirmait le 8 novembre qu\u2019il passe plus de pétrole par Hormuz qu\u2019avant la guerre ; PolitiFact : « Mostly False ». Kpler mesure environ la moitié (8,26 millions de barils/jour, 48 % de la base d\u2019avant-guerre). Dans la semaine du 3 au 9 décembre, le programme américain NCAGS annonce 189 passages « assistés » ; l\u2019agence britannique UKMTO n\u2019en confirme que 161, environ 80 % de moins qu\u2019avant la guerre, et écrit que des rapports antérieurs contenaient des chiffres américains non confirmés. Le Brent a pourtant perdu environ 13 % depuis le 27 novembre, à environ 85 $ (contre ~72 $ avant la guerre) : le marché parie sur la détente et sur un excédent de pétrole en 2027, pas sur ce que mesurent les navires. Aucune négociation n\u2019avance ; Trump annonce sa prochaine décision « après le début de l\u2019année ».',
     action: '→ Le prix n\u2019est pas un bulletin de situation',
   },
   {
@@ -36,7 +36,7 @@ const CONTEXT_ITEMS = [
   },
   {
     label: 'Court, moyen et long terme',
-    text: 'Court terme (d\u2019ici mi-décembre) : prix en baisse mais frappes de nouveau échangées ; une partie de la cuve de fioul, réservoir jamais sous la moitié, réserve de base de 72 heures. Dates : OPEP+ le 29 novembre, FAO le 4 décembre, Conseil énergie de l\u2019UE le 10 décembre. Moyen terme (janvier à mars) : stocks de gaz très bas en fin d\u2019hiver, fin de l\u2019interdiction russe d\u2019exporter du gazole et des déblocages de l\u2019UE le 31 janvier, Trump veut décider « après le début de l\u2019année ». Long terme (2027 et au-delà) : le GNL qatari demande environ trois ans, la récolte 2027 portera des engrais chers, et le Rhin oscille entre extrêmes : le fioul se remplit au printemps. Ce qui s\u2019est amélioré : Rhin navigable, moins de stations sans gazole, prix alimentaires mondiaux en légère baisse. Ni panique, ni fin d\u2019alerte. Le vrai risque reste la paralysie : une seule action concrète cette semaine vaut mieux que tout comprendre sans agir.',
+    text: 'Court terme (d\u2019ici début janvier) : le pétrole baisse sur l\u2019espoir, pas sur la paix ; une partie de la cuve de fioul, réservoir jamais sous la moitié, réserve de base de 72 heures. Dates : 18 décembre Bundesrat allemand, 31 décembre fin de la baisse de taxe allemande sur les carburants, 6 janvier premiers prix maximaux allemands, début janvier indice FAO de décembre. Moyen terme (janvier à mars) : stocks de gaz très bas en fin d\u2019hiver (Allemagne à environ 45 %, 63 % un an plus tôt), fin de l\u2019interdiction russe d\u2019exporter du gazole et des déblocages de l\u2019UE le 31 janvier, Trump veut décider « après le début de l\u2019année ». Long terme (2027 et au-delà) : le GNL qatari demande environ trois ans, la récolte 2027 portera des engrais chers, et le Rhin oscille entre extrêmes : le fioul se remplit au printemps, et les décisions de chauffage ou de véhicule se calculent avec un gaz à 70-90 €/MWh. Ce qui s\u2019est amélioré : Rhin navigable, pétrole, gaz, fioul et gazole en baisse, prix alimentaires mondiaux en légère baisse. Ni panique, ni fin d\u2019alerte. Le vrai risque reste la paralysie : une seule action concrète cette semaine vaut mieux que tout comprendre sans agir.',
     accent: true,
   },
 ];
@@ -51,7 +51,7 @@ export default function CrisisPromptGenerator() {
       {/* Header */}
       <div className="text-center mb-10">
         <span className="inline-block text-[0.65rem] font-semibold uppercase tracking-[0.14em] text-accent mb-4">
-          Mise à jour : 27 novembre 2026 · Gratuit · sans inscription
+          Mise à jour : 15 décembre 2026 · Gratuit · sans inscription
         </span>
         <h1 className="font-serif text-3xl sm:text-4xl font-bold text-text-primary mb-4 leading-tight">
           Hormuz bloqué — qu'est-ce que ça change pour vous&nbsp;?
@@ -230,7 +230,7 @@ export default function CrisisPromptGenerator() {
         <div className="flex-1 min-w-0">
           <div className="flex items-center gap-2 mb-1">
             <span className="text-base font-semibold text-text-primary">État des lieux interactif</span>
-            <span className="text-xs text-accent font-semibold uppercase tracking-wide border border-accent/25 rounded px-1.5 py-0.5">27.11.</span>
+            <span className="text-xs text-accent font-semibold uppercase tracking-wide border border-accent/25 rounded px-1.5 py-0.5">15.12.</span>
           </div>
           <p className="text-sm text-text-secondary leading-snug">
             Calendrier, effets domino, fourchettes de prix — ce qui attend les ménages européens et quand.
