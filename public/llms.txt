@@ -1,0 +1,21 @@
+# Hormuz bloqué : qu'est-ce que ça change pour vous ?
+
+> Outil gratuit en français, sans inscription, pour comprendre ce que la crise du détroit d'Hormuz change pour son propre quotidien. On coche sa situation (mobilité, logement et énergie, famille et santé, travail et finances, taille du ménage) ou on la décrit en ses propres mots. L'outil produit un prompt personnalisé à coller dans ChatGPT, Claude ou Gemini, pour obtenir ses priorités, ses délais et des actions concrètes en 2 minutes. L'état des lieux intégré (fioul, gazole, gaz, réserves, liquidités, court, moyen et long terme) est régulièrement mis à jour.
+
+La page est une page unique, en français. C'est un outil indépendant : aucune donnée n'est collectée et le code source est ouvert.
+
+## Page
+
+- [Hormuz bloqué : qu'est-ce que ça change pour vous ?](https://hormuz-prompt-fr.vercel.app/): sélection de la situation, champ libre, rubrique « Ce que beaucoup ignorent » (état des lieux dépliable) et prompt personnalisé à copier
+
+## Situations proposées
+
+- Mobilité
+- Logement et énergie
+- Famille et santé
+- Travail et finances
+- Taille du ménage
+
+## Technique
+
+- [Plan du site](https://hormuz-prompt-fr.vercel.app/sitemap.xml)
